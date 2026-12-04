@@ -12,7 +12,7 @@ I specialize in Golang backend development, microservices, API development, and 
 - **Backend:** Go, REST APIs, Microservices
 - **Frontend:** React.js
 - **Databases:** PostgreSQL, MySQL, Redis
-- **Cloud:** AWS (S3, SQS, SNS, Lambda, EC2, ECS)
+- **Cloud:** AWS (S3, SQS, SNS, IAM)
 - **DevOps:** Docker, CI/CD
 - **Concepts:** Design Patterns, Dependency Injection, Concurrency, Database Optimization
 
