@@ -16,6 +16,7 @@ I specialize in Golang backend development, microservices, API development, and 
 - **DevOps:** Docker, CI/CD
 - **Concepts:** Design Patterns, Dependency Injection, Concurrency, Database Optimization
 
+<!-- 
 ### 🚀 Featured Projects
 
 **Go Notes App**
@@ -28,6 +29,7 @@ I specialize in Golang backend development, microservices, API development, and 
 - Exploring transaction processing
 - Idempotency and concurrency handling
 - Database consistency concepts
+comment -->
 
 ### 📚 Technical Learning & Practice
 
