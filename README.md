@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Trupti 👋
 
-<!--
-**trjade/trjade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Software Developer | Golang Backend | Microservices | React
 
-Here are some ideas to get you started:
+I'm a Software Developer with nearly 8 years of experience building backend services, REST APIs, and full-stack applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I specialize in Golang backend development, microservices, API development, and database optimization.
+
+### 💻 Technical Skills
+
+- **Languages:** Golang, PHP, JavaScript, TypeScript
+- **Backend:** Go, REST APIs, Microservices
+- **Frontend:** React.js
+- **Databases:** PostgreSQL, MySQL, Redis
+- **Cloud:** AWS (S3, SQS, SNS, Lambda, EC2, ECS)
+- **DevOps:** Docker, CI/CD
+- **Concepts:** Design Patterns, Dependency Injection, Concurrency, Database Optimization
+
+### 🚀 Featured Projects
+
+**Go Notes App**
+- Go-based microservices application
+- REST API development
+- Docker and Docker Compose
+- CI/CD with GitHub Actions
+
+**Wallet Transfer Service**
+- Exploring transaction processing
+- Idempotency and concurrency handling
+- Database consistency concepts
+
+### 📚 Technical Learning & Practice
+
+I regularly work on:
+- Golang programming and interview preparation
+- Go design patterns and clean architecture
+- SQL and database optimization
+- REST API design and microservices
+- AWS, CI/CD and DevOps concepts
+
+### 🎯 Current Focus
+
+Deepening my expertise in Golang, scalable backend systems, microservices architecture, AWS, and full-stack development.
+
+---
+
+*Always learning, building, and improving.*
