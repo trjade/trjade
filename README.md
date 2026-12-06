@@ -38,7 +38,7 @@ A proof-of-concept banking backend demonstrating maker-checker workflows, role-p
 ### 📚 Engineering Focus & Technical Expertise
 
 I regularly work on:
-- Golang programming and interview preparation
+- Golang backend engineering and scalable application development
 - Go design patterns and clean architecture
 - SQL and database optimization
 - REST API design and microservices
@@ -54,4 +54,4 @@ Deepening my expertise in Golang, scalable backend systems, microservices archit
 
 ### 🤝 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/trupti-sonar-jade-7733389a/)
+[LinkedIn](https://www.linkedin.com/in/trupti-sonar-jade-7733389a/)
