@@ -31,7 +31,16 @@ I specialize in Golang backend development, microservices, API development, and 
 - Database consistency concepts
 comment -->
 
-### 📚 Technical Learning & Practice
+### 📚 Professional Responsibilities
+
+- Designing and developing backend APIs using Golang.
+- Building and maintaining RESTful services
+- Working with relational databases and query optimization
+- Implementing concurrent/background processing
+- Integrating AWS services
+- Collaborating on React-based applications
+  
+### 📚 Engineering Focus & Technical Expertise
 
 I regularly work on:
 - Golang programming and interview preparation
