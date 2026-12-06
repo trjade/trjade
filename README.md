@@ -4,7 +4,7 @@
 
 I'm a Software Developer with nearly 8 years of experience building backend services, REST APIs, and full-stack applications.
 
-I specialize in Golang backend development, microservices, API development, and database optimization.
+My expertise includes Golang backend development, microservices, PHP and Laravel application development, React.js, API development, and database optimization.
 
 ### 💻 Technical Skills
 
@@ -34,7 +34,7 @@ A proof-of-concept banking backend demonstrating maker-checker workflows, role-p
 - Integrating AWS services such as S3, SQS, and SNS.
 - Collaborating on React-based applications and frontend-backend integration.
 - Developing and maintaining PHP and Laravel applications.
-- Supporting production deployments, troubleshooting, and maintenance of monolithic and microservices-based applications.
+- Handling production deployments of monolithic applications, along with production troubleshooting and maintenance of both monolithic and microservices-based applications.
 
   
 ### 📚 Engineering Focus & Technical Expertise
@@ -48,7 +48,7 @@ I regularly work on:
 
 ### 🎯 Current Focus
 
-Deepening my expertise in Golang, scalable backend systems, microservices architecture, AWS, and full-stack development.
+Focused on building scalable backend systems using Golang, strengthening microservices architecture, AWS cloud development, and full-stack application development.
 
 ---
 
