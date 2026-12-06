@@ -1,6 +1,6 @@
 # Hi, I'm Trupti 👋
 
-### Senior Software Developer | Golang Backend | Microservices | React
+### Senior Software Developer | Golang Backend | Microservices | React | AWS
 
 I'm a Software Developer with nearly 8 years of experience building backend services, REST APIs, and full-stack applications.
 
