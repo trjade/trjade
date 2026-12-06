@@ -16,20 +16,15 @@ I specialize in Golang backend development, microservices, API development, and 
 - **DevOps:** Docker, CI/CD
 - **Concepts:** Design Patterns, Dependency Injection, Concurrency, Database Optimization
 
-<!-- 
+
 ### 🚀 Featured Projects
 
-**Go Notes App**
-- Go-based microservices application
-- REST API development
-- Docker and Docker Compose
-- CI/CD with GitHub Actions
+**[Workflow Approval Platform](https://github.com/trjade/workflow-approval-platform)**
 
-**Wallet Transfer Service**
-- Exploring transaction processing
-- Idempotency and concurrency handling
-- Database consistency concepts
-comment -->
+**Golang | Workflow Approval | Maker-Checker | Role-Based Authorization**
+
+A proof-of-concept banking backend demonstrating maker-checker workflows, role-policy-based authorization, transaction validation, and approval processes in a multi-tenant environment.
+
 
 ### 📚 Professional Responsibilities
 
