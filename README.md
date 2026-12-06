@@ -51,3 +51,7 @@ Deepening my expertise in Golang, scalable backend systems, microservices archit
 ---
 
 *Always learning, building, and improving.*
+
+### 🤝 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/trupti-sonar-jade-7733389a/)
