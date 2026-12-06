@@ -34,6 +34,7 @@ A proof-of-concept banking backend demonstrating maker-checker workflows, role-p
 - Integrating AWS services such as S3, SQS, and SNS.
 - Collaborating on React-based applications and frontend-backend integration.
 - Developing and maintaining PHP and Laravel applications.
+- Supporting production deployments, troubleshooting, and maintenance of monolithic and microservices-based applications.
 
   
 ### 📚 Engineering Focus & Technical Expertise
