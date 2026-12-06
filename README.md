@@ -29,19 +29,12 @@ A proof-of-concept banking backend demonstrating maker-checker workflows, role-p
 ### 📚 Professional Responsibilities
 
 - Designing and developing backend APIs and microservices using Golang.
-
-Developing and maintaining PHP and Laravel applications.
-
-Building and maintaining RESTful services and third-party integrations.
-
-Working with PostgreSQL and MySQL databases, including query optimization.
-
-Implementing concurrent and background processing using Goroutines.
-
-Integrating AWS services such as S3, SQS, and SNS.
-
-Collaborating on React-based applications and frontend-backend integration.
-
+- Developing and maintaining PHP and Laravel applications.
+- Building and maintaining RESTful services and third-party integrations.
+- Working with PostgreSQL and MySQL databases, including query optimization.
+- Implementing concurrent and background processing using Goroutines.
+- Integrating AWS services such as S3, SQS, and SNS.
+- Collaborating on React-based applications and frontend-backend integration.
 
   
 ### 📚 Engineering Focus & Technical Expertise
